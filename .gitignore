@@ -1,0 +1,12 @@
+__pycache__/
+
+outputs/backups/
+outputs/debug_fetch/
+outputs/docProps/
+outputs/xl/
+outputs/_rels/
+outputs/[[]Content_Types].xml
+
+outputs/*.log
+outputs/*.bak.log
+outputs/*.completed.txt
